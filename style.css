@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.player-container {
+    width: 320px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.cover {
+    width: 200px;
+    height: 200px;
+    border-radius: 12px;
+    margin: 15px 0;
+    object-fit: cover;
+}
+
+#title {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+#artist {
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* Progress Bar */
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#progress {
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Controls */
+.controls {
+    margin-top: 20px;
+}
+
+.controls button {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 15px;
+    margin: 0 8px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #ffeb3b;
+}
+
+/* Volume Control */
+.volume-box {
+    margin-top: 20px;
+}
+
+#volume {
+    width: 100%;
+}
